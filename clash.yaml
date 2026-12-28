@@ -1,235 +1,323 @@
 # Clash(Meta) 订阅 - 由 gen_clash.py 自动生成，请勿手工修改
-# 生成时间(UTC): 2026-12-27 05:47:43
-# 节点数: 49  地区数: 27  延迟上限: 3000ms  每地区上限: 6  总上限: 80
+# 生成时间(UTC): 2026-12-28 06:32:13
+# 节点数: 68  地区数: 37  延迟上限: 3000ms  每地区上限: 6  总上限: 80
 # 节点名含义: 地区 序号 · 质量分 (score = 40×(1-TCP/上限) + 40×(1-HTTP(S)/上限) + 20×AI通过比例；未做 HTTP(S) 校验时为 70/0/30)，🤖=AI 服务全通 💬=部分通
-# 本订阅内 AI 连通性: 🤖 ChatGPT 30 个  🎭 Claude 30 个  ✨ Gemini 29 个
+# 本订阅内 AI 连通性: 🤖 ChatGPT 42 个  🎭 Claude 40 个  ✨ Gemini 48 个
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: warning
 proxies:
+- name: 🇨🇦 CA-01 · 94 🤖
+  type: http
+  server: 70.38.101.182
+  port: 40000
 - name: 🇯🇵 JP-01 · 94 🤖
+  type: http
+  server: 140.238.32.108
+  port: 3128
+- name: 🇯🇵 JP-02 · 92 🤖
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+  udp: true
+- name: 🇯🇵 JP-03 · 92 🤖
+  type: http
+  server: 160.25.135.206
+  port: 26021
+- name: 🇯🇵 JP-04 · 90 🤖
   type: socks5
   server: 101.36.104.239
   port: 10808
   udp: true
-- name: 🇰🇷 KR-01 · 93 🤖
+- name: 🇯🇵 JP-05 · 64 💬
+  type: socks5
+  server: 152.69.202.88
+  port: 1080
+  udp: true
+- name: 🇰🇷 KR-01 · 92 🤖
   type: socks5
   server: 121.169.46.116
   port: 1090
   udp: true
-- name: 🇰🇷 KR-02 · 83 💬
+- name: 🇰🇷 KR-02 · 90 🤖
   type: socks5
   server: 183.106.215.208
   port: 1080
   udp: true
-- name: 🇨🇭 CH-01 · 90 🤖
+- name: 🇺🇸 US-01 · 92 🤖
   type: http
-  server: 185.191.239.248
+  server: 74.82.50.155
   port: 3128
-- name: 🇱🇺 LU-01 · 90 🤖
+- name: 🇺🇸 US-02 · 83 🤖
+  type: socks5
+  server: 45.61.188.134
+  port: 44499
+  udp: true
+- name: 🇺🇸 US-03 · 79 💬
+  type: http
+  server: 165.154.162.73
+  port: 8888
+- name: 🇺🇸 US-04 · 75 🤖
+  type: socks5
+  server: 149.248.18.106
+  port: 1081
+  udp: true
+- name: 🇱🇺 LU-01 · 91 🤖
   type: http
   server: 107.189.11.28
   port: 8443
-- name: 🇩🇪 DE-01 · 89 🤖
-  type: http
-  server: 94.130.195.125
-  port: 8080
-- name: 🇩🇪 DE-02 · 74 💬
-  type: http
-  server: 46.232.249.209
-  port: 40001
-- name: 🇺🇦 UA-01 · 88 🤖
+- name: 🇺🇦 UA-01 · 90 🤖
   type: http
   server: 176.111.37.5
   port: 39811
-- name: 🇸🇬 SG-01 · 88 🤖
+- name: 🇧🇩 BD-01 · 87 🤖
   type: socks5
-  server: 43.160.245.155
-  port: 8080
+  server: 103.187.22.219
+  port: 1080
   udp: true
-- name: 🇭🇰 HK-01 · 85 💬
+- name: 🇧🇩 BD-02 · 52 💬
+  type: socks5
+  server: 202.5.39.14
+  port: 1080
+  udp: true
+- name: 🇧🇩 BD-03 · 48 🤖
+  type: http
+  server: 103.134.56.148
+  port: 8081
+- name: 🇵🇱 PL-01 · 86 🤖
+  type: socks5
+  server: 57.128.231.218
+  port: 1008
+  udp: true
+- name: 🇭🇰 HK-01 · 86 💬
   type: socks5
   server: 123.58.219.171
   port: 10808
   udp: true
-- name: 🇭🇰 HK-02 · 81 💬
-  type: http
-  server: 34.96.238.40
-  port: 8080
+- name: 🇭🇰 HK-02 · 61 💬
+  type: socks5
+  server: 154.12.90.47
+  port: 1080
+  udp: true
+- name: 🇭🇰 HK-03 · 57 💬
+  type: socks5
+  server: 149.88.72.174
+  port: 5555
+  udp: true
+- name: 🇮🇳 IN-01 · 86 🤖
+  type: socks5
+  server: 121.241.64.115
+  port: 1080
+  udp: true
+- name: 🇮🇳 IN-02 · 65 💬
+  type: socks5
+  server: 103.124.174.101
+  port: 1080
+  udp: true
 - name: 🇨🇲 CM-01 · 84 🤖
   type: http
   server: 102.244.78.61
-  port: 8086
+  port: 8083
 - name: 🇨🇲 CM-02 · 84 🤖
   type: http
   server: 102.244.78.61
-  port: 8084
-- name: 🇨🇲 CM-03 · 84 🤖
-  type: http
-  server: 102.244.78.61
-  port: 8090
-- name: 🇨🇲 CM-04 · 84 🤖
-  type: http
-  server: 102.244.78.61
   port: 8082
-- name: 🇨🇲 CM-05 · 84 🤖
+- name: 🇨🇲 CM-03 · 50 💬
+  type: socks5
+  server: 143.105.153.7
+  port: 1080
+  udp: true
+- name: 🇩🇪 DE-01 · 83 💬
+  type: socks5
+  server: 46.232.249.209
+  port: 40001
+  udp: true
+- name: 🇩🇪 DE-02 · 71
+  type: socks5
+  server: 161.35.70.249
+  port: 1080
+  udp: true
+- name: 🇩🇪 DE-03 · 63 🤖
+  type: socks5
+  server: 91.107.179.68
+  port: 10809
+  udp: true
+- name: 🇪🇬 EG-01 · 83 💬
   type: http
-  server: 102.244.78.61
-  port: 8085
-- name: 🇪🇬 EG-01 · 81 💬
-  type: http
-  server: 197.164.101.13
+  server: 41.196.16.228
   port: 1981
-- name: 🇪🇬 EG-02 · 75 💬
-  type: http
-  server: 197.164.101.14
-  port: 1981
-- name: 🇪🇬 EG-03 · 72 💬
-  type: http
-  server: 197.164.101.13
-  port: 1976
-- name: 🇪🇬 EG-04 · 68
+- name: 🇪🇬 EG-02 · 83 💬
   type: http
   server: 41.196.16.228
   port: 1976
-- name: 🇪🇬 EG-05 · 68
+- name: 🇪🇬 EG-03 · 81 💬
   type: http
-  server: 41.196.16.226
+  server: 45.240.232.62
+  port: 8080
+- name: 🇪🇬 EG-04 · 71 💬
+  type: http
+  server: 197.164.101.14
   port: 1976
-- name: 🇪🇸 ES-01 · 80 🤖
+- name: 🇪🇬 EG-05 · 58 💬
   type: http
-  server: 194.224.186.253
-  port: 8000
-- name: 🇺🇸 US-01 · 78 💬
-  type: http
-  server: 165.154.162.73
-  port: 8888
-- name: 🇺🇸 US-02 · 75
+  server: 197.164.101.14
+  port: 1981
+- name: 🇷🇴 RO-01 · 83 🤖
   type: socks5
-  server: 138.68.60.8
+  server: 82.152.132.48
+  port: 40000
+  udp: true
+- name: 🇧🇷 BR-01 · 81 🤖
+  type: socks5
+  server: 186.249.185.41
   port: 1080
   udp: true
-- name: 🇺🇸 US-03 · 72
+- name: 🇸🇾 SY-01 · 77 💬
   type: socks5
-  server: 198.199.86.11
+  server: 178.253.103.220
   port: 1080
   udp: true
-- name: 🇺🇸 US-04 · 53 🤖
+- name: 🇸🇾 SY-02 · 51 💬
   type: socks5
-  server: 154.94.235.84
-  port: 1081
-  udp: true
-- name: 🇹🇭 TH-01 · 78 💬
-  type: socks5
-  server: 113.53.91.21
+  server: 178.253.99.232
   port: 1080
   udp: true
-- name: 🇵🇰 PK-01 · 76 🤖
-  type: socks5
-  server: 111.119.162.248
-  port: 10981
-  udp: true
-- name: 🇵🇰 PK-02 · 73 🤖
-  type: socks5
-  server: 111.119.162.248
-  port: 10908
-  udp: true
-- name: 🇵🇰 PK-03 · 66 🤖
-  type: socks5
-  server: 111.119.162.248
-  port: 10927
-  udp: true
-- name: 🇵🇰 PK-04 · 64 🤖
-  type: socks5
-  server: 111.119.162.248
-  port: 10928
-  udp: true
-- name: 🇸🇪 SE-01 · 74 🤖
+- name: 🇹🇭 TH-01 · 77 🤖
   type: http
-  server: 147.45.72.17
+  server: 161.246.52.57
   port: 3128
-- name: 🇵🇱 PL-01 · 73 🤖
+- name: 🇹🇭 TH-02 · 54 💬
   type: socks5
-  server: 178.183.72.25
+  server: 1.10.186.131
   port: 1080
   udp: true
-- name: 🇨🇿 CZ-01 · 71 💬
+- name: 🇬🇧 GB-01 · 71
+  type: http
+  server: 34.105.252.3
+  port: 3128
+- name: 🇳🇵 NP-01 · 71 🤖
   type: socks5
-  server: 176.62.233.206
+  server: 202.166.205.232
   port: 1080
   udp: true
-- name: 🇷🇺 RU-01 · 70 💬
+- name: 🇮🇩 ID-01 · 70 💬
   type: socks5
-  server: 81.211.23.102
+  server: 103.115.20.99
+  port: 8199
+  udp: true
+- name: 🇮🇩 ID-02 · 47 💬
+  type: http
+  server: 103.30.193.21
+  port: 8080
+- name: 🇮🇩 ID-03 · 44 💬
+  type: http
+  server: 138.252.253.3
+  port: 8080
+- name: 🇮🇩 ID-04 · 34 💬
+  type: http
+  server: 103.132.54.42
+  port: 8080
+- name: 🇫🇷 FR-01 · 69
+  type: http
+  server: 173.212.234.174
+  port: 3128
+- name: 🇰🇬 KG-01 · 68 💬
+  type: socks5
+  server: 85.113.29.186
   port: 1080
   udp: true
-- name: 🇷🇺 RU-02 · 51
+- name: 🇷🇺 RU-01 · 67 💬
   type: socks5
-  server: 188.233.187.89
+  server: 78.111.149.103
   port: 1080
   udp: true
-- name: 🇷🇺 RU-03 · 30
+- name: 🇷🇺 RU-02 · 66
   type: socks5
   server: 89.148.196.156
   port: 1080
   udp: true
-- name: 🇫🇮 FI-01 · 66
+- name: 🇷🇺 RU-03 · 58 💬
+  type: http
+  server: 95.140.18.238
+  port: 22993
+- name: 🇷🇺 RU-04 · 47
+  type: socks5
+  server: 62.220.49.233
+  port: 1080
+  udp: true
+- name: 🇰🇪 KE-01 · 64 💬
+  type: socks5
+  server: 197.232.45.21
+  port: 1080
+  udp: true
+- name: 🇫🇮 FI-01 · 63
   type: http
   server: 77.42.95.221
-  port: 8888
-- name: 🇫🇮 FI-02 · 64
-  type: socks5
-  server: 65.109.189.103
-  port: 443
-  udp: true
-- name: 🇮🇷 IR-01 · 62
-  type: socks5
-  server: 94.183.150.152
-  port: 1080
-  udp: true
-- name: 🇮🇩 ID-01 · 62 💬
-  type: http
-  server: 103.179.253.43
-  port: 8181
-- name: 🇦🇺 AU-01 · 59 💬
-  type: http
-  server: 210.8.69.106
-  port: 808
-- name: 🇻🇳 VN-01 · 55 💬
-  type: socks5
-  server: 113.161.185.238
-  port: 1080
-  udp: true
-- name: 🇻🇳 VN-02 · 55 🤖
-  type: socks5
-  server: 171.253.94.71
-  port: 1081
-  udp: true
-- name: 🇻🇳 VN-03 · 37
+  port: 8889
+- name: 🇻🇳 VN-01 · 59 💬
   type: socks5
   server: 113.176.131.113
   port: 1080
   udp: true
-- name: 🇳🇵 NP-01 · 52 💬
+- name: 🇦🇲 AM-01 · 58 💬
   type: socks5
-  server: 124.41.204.50
+  server: 178.160.199.30
   port: 1080
   udp: true
-- name: 🇰🇬 KG-01 · 48 🤖
+- name: 🇿🇦 ZA-01 · 57 💬
   type: socks5
-  server: 212.112.113.99
+  server: 165.16.246.189
   port: 1080
   udp: true
-- name: 🇲🇽 MX-01 · 47
+- name: 🇦🇹 AT-01 · 57 💬
+  type: socks5
+  server: 185.199.81.66
+  port: 1080
+  udp: true
+- name: 🇲🇩 MD-01 · 56 💬
+  type: socks5
+  server: 89.28.16.242
+  port: 1080
+  udp: true
+- name: 🇦🇷 AR-01 · 55
   type: http
-  server: 38.58.76.246
+  server: 45.232.0.2
+  port: 8080
+- name: 🇦🇷 AR-02 · 48 💬
+  type: http
+  server: 168.194.34.196
+  port: 9001
+- name: 🇦🇷 AR-03 · 46 💬
+  type: http
+  server: 181.79.170.57
   port: 999
-- name: 🇿🇦 ZA-01 · 44 💬
+- name: 🇰🇭 KH-01 · 55 🤖
   type: socks5
-  server: 102.177.115.206
+  server: 157.85.64.237
   port: 1080
   udp: true
+- name: 🇹🇷 TR-01 · 45 💬
+  type: http
+  server: 176.88.65.178
+  port: 8080
+- name: 🇺🇬 UG-01 · 45 💬
+  type: socks5
+  server: 160.119.151.50
+  port: 1080
+  udp: true
+- name: 🇦🇺 AU-01 · 44 🤖
+  type: http
+  server: 210.8.69.106
+  port: 808
+- name: 🇵🇭 PH-01 · 36 💬
+  type: http
+  server: 112.211.134.23
+  port: 3128
+- name: 🇲🇽 MX-01 · 31 💬
+  type: http
+  server: 170.78.208.28
+  port: 999
 proxy-groups:
 - name: PROXY
   type: select
@@ -238,204 +326,342 @@ proxy-groups:
   - 🤖 ChatGPT
   - 🎭 Claude
   - ✨ Gemini
+  - 🇯🇵 日本
   - 🇪🇬 埃及
-  - 🇨🇲 喀麦隆
   - 🇺🇸 美国
-  - 🇵🇰 巴基斯坦
-  - 🇻🇳 越南
+  - 🇮🇩 印度尼西亚
   - 🇷🇺 俄罗斯
-  - 🇰🇷 韩国
-  - 🇫🇮 芬兰
   - 🇩🇪 德国
   - 🇭🇰 中国香港
-  - 🇯🇵 日本
-  - 🇨🇭 瑞士
-  - 🇱🇺 卢森堡
-  - 🇺🇦 乌克兰
-  - 🇸🇪 瑞典
-  - 🇨🇿 捷克
-  - 🇸🇬 新加坡
-  - 🇵🇱 波兰
-  - 🇪🇸 西班牙
-  - 🇮🇷 伊朗
+  - 🇦🇷 阿根廷
+  - 🇨🇲 喀麦隆
+  - 🇧🇩 孟加拉国
+  - 🇰🇷 韩国
+  - 🇸🇾 叙利亚
   - 🇹🇭 泰国
-  - 🇦🇺 澳大利亚
-  - 🇮🇩 印度尼西亚
-  - 🇲🇽 墨西哥
+  - 🇮🇳 印度
+  - 🇨🇦 加拿大
+  - 🇬🇧 英国
+  - 🇵🇱 波兰
+  - 🇺🇦 乌克兰
+  - 🇱🇺 卢森堡
+  - 🇫🇮 芬兰
+  - 🇷🇴 罗马尼亚
+  - 🇫🇷 法国
+  - 🇦🇲 亚美尼亚
+  - 🇧🇷 巴西
+  - 🇲🇩 摩尔多瓦
   - 🇰🇬 吉尔吉斯斯坦
-  - 🇳🇵 尼泊尔
+  - 🇰🇪 肯尼亚
   - 🇿🇦 南非
+  - 🇦🇹 奥地利
+  - 🇹🇷 土耳其
+  - 🇻🇳 越南
+  - 🇳🇵 尼泊尔
+  - 🇲🇽 墨西哥
+  - 🇺🇬 乌干达
+  - 🇵🇭 菲律宾
+  - 🇰🇭 柬埔寨
+  - 🇦🇺 澳大利亚
   - DIRECT
 - name: ♻️ 自动选择
   type: url-test
   proxies:
+  - 🇨🇦 CA-01 · 94 🤖
   - 🇯🇵 JP-01 · 94 🤖
-  - 🇰🇷 KR-01 · 93 🤖
-  - 🇰🇷 KR-02 · 83 💬
-  - 🇨🇭 CH-01 · 90 🤖
-  - 🇱🇺 LU-01 · 90 🤖
-  - 🇩🇪 DE-01 · 89 🤖
-  - 🇩🇪 DE-02 · 74 💬
-  - 🇺🇦 UA-01 · 88 🤖
-  - 🇸🇬 SG-01 · 88 🤖
-  - 🇭🇰 HK-01 · 85 💬
-  - 🇭🇰 HK-02 · 81 💬
+  - 🇯🇵 JP-02 · 92 🤖
+  - 🇯🇵 JP-03 · 92 🤖
+  - 🇯🇵 JP-04 · 90 🤖
+  - 🇯🇵 JP-05 · 64 💬
+  - 🇰🇷 KR-01 · 92 🤖
+  - 🇰🇷 KR-02 · 90 🤖
+  - 🇺🇸 US-01 · 92 🤖
+  - 🇺🇸 US-02 · 83 🤖
+  - 🇺🇸 US-03 · 79 💬
+  - 🇺🇸 US-04 · 75 🤖
+  - 🇱🇺 LU-01 · 91 🤖
+  - 🇺🇦 UA-01 · 90 🤖
+  - 🇧🇩 BD-01 · 87 🤖
+  - 🇧🇩 BD-02 · 52 💬
+  - 🇧🇩 BD-03 · 48 🤖
+  - 🇵🇱 PL-01 · 86 🤖
+  - 🇭🇰 HK-01 · 86 💬
+  - 🇭🇰 HK-02 · 61 💬
+  - 🇭🇰 HK-03 · 57 💬
+  - 🇮🇳 IN-01 · 86 🤖
+  - 🇮🇳 IN-02 · 65 💬
   - 🇨🇲 CM-01 · 84 🤖
   - 🇨🇲 CM-02 · 84 🤖
-  - 🇨🇲 CM-03 · 84 🤖
-  - 🇨🇲 CM-04 · 84 🤖
-  - 🇨🇲 CM-05 · 84 🤖
-  - 🇪🇬 EG-01 · 81 💬
-  - 🇪🇬 EG-02 · 75 💬
-  - 🇪🇬 EG-03 · 72 💬
-  - 🇪🇬 EG-04 · 68
-  - 🇪🇬 EG-05 · 68
-  - 🇪🇸 ES-01 · 80 🤖
-  - 🇺🇸 US-01 · 78 💬
-  - 🇺🇸 US-02 · 75
-  - 🇺🇸 US-03 · 72
-  - 🇺🇸 US-04 · 53 🤖
-  - 🇹🇭 TH-01 · 78 💬
-  - 🇵🇰 PK-01 · 76 🤖
-  - 🇵🇰 PK-02 · 73 🤖
-  - 🇵🇰 PK-03 · 66 🤖
-  - 🇵🇰 PK-04 · 64 🤖
-  - 🇸🇪 SE-01 · 74 🤖
-  - 🇵🇱 PL-01 · 73 🤖
-  - 🇨🇿 CZ-01 · 71 💬
-  - 🇷🇺 RU-01 · 70 💬
-  - 🇷🇺 RU-02 · 51
-  - 🇷🇺 RU-03 · 30
-  - 🇫🇮 FI-01 · 66
-  - 🇫🇮 FI-02 · 64
-  - 🇮🇷 IR-01 · 62
-  - 🇮🇩 ID-01 · 62 💬
-  - 🇦🇺 AU-01 · 59 💬
-  - 🇻🇳 VN-01 · 55 💬
-  - 🇻🇳 VN-02 · 55 🤖
-  - 🇻🇳 VN-03 · 37
-  - 🇳🇵 NP-01 · 52 💬
-  - 🇰🇬 KG-01 · 48 🤖
-  - 🇲🇽 MX-01 · 47
-  - 🇿🇦 ZA-01 · 44 💬
+  - 🇨🇲 CM-03 · 50 💬
+  - 🇩🇪 DE-01 · 83 💬
+  - 🇩🇪 DE-02 · 71
+  - 🇩🇪 DE-03 · 63 🤖
+  - 🇪🇬 EG-01 · 83 💬
+  - 🇪🇬 EG-02 · 83 💬
+  - 🇪🇬 EG-03 · 81 💬
+  - 🇪🇬 EG-04 · 71 💬
+  - 🇪🇬 EG-05 · 58 💬
+  - 🇷🇴 RO-01 · 83 🤖
+  - 🇧🇷 BR-01 · 81 🤖
+  - 🇸🇾 SY-01 · 77 💬
+  - 🇸🇾 SY-02 · 51 💬
+  - 🇹🇭 TH-01 · 77 🤖
+  - 🇹🇭 TH-02 · 54 💬
+  - 🇬🇧 GB-01 · 71
+  - 🇳🇵 NP-01 · 71 🤖
+  - 🇮🇩 ID-01 · 70 💬
+  - 🇮🇩 ID-02 · 47 💬
+  - 🇮🇩 ID-03 · 44 💬
+  - 🇮🇩 ID-04 · 34 💬
+  - 🇫🇷 FR-01 · 69
+  - 🇰🇬 KG-01 · 68 💬
+  - 🇷🇺 RU-01 · 67 💬
+  - 🇷🇺 RU-02 · 66
+  - 🇷🇺 RU-03 · 58 💬
+  - 🇷🇺 RU-04 · 47
+  - 🇰🇪 KE-01 · 64 💬
+  - 🇫🇮 FI-01 · 63
+  - 🇻🇳 VN-01 · 59 💬
+  - 🇦🇲 AM-01 · 58 💬
+  - 🇿🇦 ZA-01 · 57 💬
+  - 🇦🇹 AT-01 · 57 💬
+  - 🇲🇩 MD-01 · 56 💬
+  - 🇦🇷 AR-01 · 55
+  - 🇦🇷 AR-02 · 48 💬
+  - 🇦🇷 AR-03 · 46 💬
+  - 🇰🇭 KH-01 · 55 🤖
+  - 🇹🇷 TR-01 · 45 💬
+  - 🇺🇬 UG-01 · 45 💬
+  - 🇦🇺 AU-01 · 44 🤖
+  - 🇵🇭 PH-01 · 36 💬
+  - 🇲🇽 MX-01 · 31 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: 🤖 ChatGPT
   type: url-test
   proxies:
+  - 🇨🇦 CA-01 · 94 🤖
   - 🇯🇵 JP-01 · 94 🤖
-  - 🇰🇷 KR-01 · 93 🤖
-  - 🇰🇷 KR-02 · 83 💬
-  - 🇨🇭 CH-01 · 90 🤖
-  - 🇱🇺 LU-01 · 90 🤖
-  - 🇩🇪 DE-01 · 89 🤖
-  - 🇺🇦 UA-01 · 88 🤖
-  - 🇸🇬 SG-01 · 88 🤖
+  - 🇯🇵 JP-02 · 92 🤖
+  - 🇯🇵 JP-03 · 92 🤖
+  - 🇯🇵 JP-04 · 90 🤖
+  - 🇯🇵 JP-05 · 64 💬
+  - 🇰🇷 KR-01 · 92 🤖
+  - 🇰🇷 KR-02 · 90 🤖
+  - 🇺🇸 US-01 · 92 🤖
+  - 🇺🇸 US-02 · 83 🤖
+  - 🇺🇸 US-03 · 79 💬
+  - 🇺🇸 US-04 · 75 🤖
+  - 🇱🇺 LU-01 · 91 🤖
+  - 🇺🇦 UA-01 · 90 🤖
+  - 🇧🇩 BD-01 · 87 🤖
+  - 🇧🇩 BD-02 · 52 💬
+  - 🇧🇩 BD-03 · 48 🤖
+  - 🇵🇱 PL-01 · 86 🤖
+  - 🇮🇳 IN-01 · 86 🤖
   - 🇨🇲 CM-01 · 84 🤖
   - 🇨🇲 CM-02 · 84 🤖
-  - 🇨🇲 CM-03 · 84 🤖
-  - 🇨🇲 CM-04 · 84 🤖
-  - 🇨🇲 CM-05 · 84 🤖
-  - 🇪🇬 EG-01 · 81 💬
-  - 🇪🇬 EG-02 · 75 💬
-  - 🇪🇬 EG-03 · 72 💬
-  - 🇪🇸 ES-01 · 80 🤖
-  - 🇺🇸 US-04 · 53 🤖
-  - 🇹🇭 TH-01 · 78 💬
-  - 🇵🇰 PK-01 · 76 🤖
-  - 🇵🇰 PK-02 · 73 🤖
-  - 🇵🇰 PK-03 · 66 🤖
-  - 🇵🇰 PK-04 · 64 🤖
-  - 🇸🇪 SE-01 · 74 🤖
-  - 🇵🇱 PL-01 · 73 🤖
-  - 🇮🇩 ID-01 · 62 💬
-  - 🇦🇺 AU-01 · 59 💬
-  - 🇻🇳 VN-01 · 55 💬
-  - 🇻🇳 VN-02 · 55 🤖
-  - 🇰🇬 KG-01 · 48 🤖
+  - 🇨🇲 CM-03 · 50 💬
+  - 🇩🇪 DE-01 · 83 💬
+  - 🇩🇪 DE-03 · 63 🤖
+  - 🇪🇬 EG-01 · 83 💬
+  - 🇪🇬 EG-02 · 83 💬
+  - 🇪🇬 EG-03 · 81 💬
+  - 🇪🇬 EG-05 · 58 💬
+  - 🇷🇴 RO-01 · 83 🤖
+  - 🇧🇷 BR-01 · 81 🤖
+  - 🇹🇭 TH-01 · 77 🤖
+  - 🇳🇵 NP-01 · 71 🤖
+  - 🇰🇬 KG-01 · 68 💬
+  - 🇰🇪 KE-01 · 64 💬
+  - 🇿🇦 ZA-01 · 57 💬
+  - 🇦🇹 AT-01 · 57 💬
+  - 🇦🇷 AR-03 · 46 💬
+  - 🇰🇭 KH-01 · 55 🤖
+  - 🇹🇷 TR-01 · 45 💬
+  - 🇺🇬 UG-01 · 45 💬
+  - 🇦🇺 AU-01 · 44 🤖
+  - 🇵🇭 PH-01 · 36 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: 🎭 Claude
   type: url-test
   proxies:
+  - 🇨🇦 CA-01 · 94 🤖
   - 🇯🇵 JP-01 · 94 🤖
-  - 🇰🇷 KR-01 · 93 🤖
-  - 🇰🇷 KR-02 · 83 💬
-  - 🇨🇭 CH-01 · 90 🤖
-  - 🇱🇺 LU-01 · 90 🤖
-  - 🇩🇪 DE-01 · 89 🤖
-  - 🇩🇪 DE-02 · 74 💬
-  - 🇺🇦 UA-01 · 88 🤖
-  - 🇸🇬 SG-01 · 88 🤖
-  - 🇭🇰 HK-01 · 85 💬
-  - 🇭🇰 HK-02 · 81 💬
+  - 🇯🇵 JP-02 · 92 🤖
+  - 🇯🇵 JP-03 · 92 🤖
+  - 🇯🇵 JP-04 · 90 🤖
+  - 🇰🇷 KR-01 · 92 🤖
+  - 🇰🇷 KR-02 · 90 🤖
+  - 🇺🇸 US-01 · 92 🤖
+  - 🇺🇸 US-02 · 83 🤖
+  - 🇺🇸 US-04 · 75 🤖
+  - 🇱🇺 LU-01 · 91 🤖
+  - 🇺🇦 UA-01 · 90 🤖
+  - 🇧🇩 BD-01 · 87 🤖
+  - 🇧🇩 BD-03 · 48 🤖
+  - 🇵🇱 PL-01 · 86 🤖
+  - 🇭🇰 HK-01 · 86 💬
+  - 🇭🇰 HK-02 · 61 💬
+  - 🇮🇳 IN-01 · 86 🤖
   - 🇨🇲 CM-01 · 84 🤖
   - 🇨🇲 CM-02 · 84 🤖
-  - 🇨🇲 CM-03 · 84 🤖
-  - 🇨🇲 CM-04 · 84 🤖
-  - 🇨🇲 CM-05 · 84 🤖
-  - 🇪🇸 ES-01 · 80 🤖
-  - 🇺🇸 US-01 · 78 💬
-  - 🇺🇸 US-04 · 53 🤖
-  - 🇹🇭 TH-01 · 78 💬
-  - 🇵🇰 PK-01 · 76 🤖
-  - 🇵🇰 PK-02 · 73 🤖
-  - 🇵🇰 PK-03 · 66 🤖
-  - 🇵🇰 PK-04 · 64 🤖
-  - 🇸🇪 SE-01 · 74 🤖
-  - 🇵🇱 PL-01 · 73 🤖
-  - 🇷🇺 RU-01 · 70 💬
-  - 🇻🇳 VN-02 · 55 🤖
-  - 🇳🇵 NP-01 · 52 💬
-  - 🇰🇬 KG-01 · 48 🤖
+  - 🇩🇪 DE-03 · 63 🤖
+  - 🇷🇴 RO-01 · 83 🤖
+  - 🇧🇷 BR-01 · 81 🤖
+  - 🇸🇾 SY-01 · 77 💬
+  - 🇸🇾 SY-02 · 51 💬
+  - 🇹🇭 TH-01 · 77 🤖
+  - 🇹🇭 TH-02 · 54 💬
+  - 🇳🇵 NP-01 · 71 🤖
+  - 🇮🇩 ID-02 · 47 💬
+  - 🇮🇩 ID-03 · 44 💬
+  - 🇷🇺 RU-01 · 67 💬
+  - 🇷🇺 RU-03 · 58 💬
+  - 🇻🇳 VN-01 · 59 💬
+  - 🇦🇲 AM-01 · 58 💬
+  - 🇲🇩 MD-01 · 56 💬
+  - 🇦🇷 AR-02 · 48 💬
+  - 🇰🇭 KH-01 · 55 🤖
+  - 🇦🇺 AU-01 · 44 🤖
+  - 🇵🇭 PH-01 · 36 💬
+  - 🇲🇽 MX-01 · 31 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: ✨ Gemini
   type: url-test
   proxies:
+  - 🇨🇦 CA-01 · 94 🤖
   - 🇯🇵 JP-01 · 94 🤖
-  - 🇰🇷 KR-01 · 93 🤖
-  - 🇨🇭 CH-01 · 90 🤖
-  - 🇱🇺 LU-01 · 90 🤖
-  - 🇩🇪 DE-01 · 89 🤖
-  - 🇺🇦 UA-01 · 88 🤖
-  - 🇸🇬 SG-01 · 88 🤖
-  - 🇭🇰 HK-01 · 85 💬
+  - 🇯🇵 JP-02 · 92 🤖
+  - 🇯🇵 JP-03 · 92 🤖
+  - 🇯🇵 JP-04 · 90 🤖
+  - 🇰🇷 KR-01 · 92 🤖
+  - 🇰🇷 KR-02 · 90 🤖
+  - 🇺🇸 US-01 · 92 🤖
+  - 🇺🇸 US-02 · 83 🤖
+  - 🇺🇸 US-04 · 75 🤖
+  - 🇱🇺 LU-01 · 91 🤖
+  - 🇺🇦 UA-01 · 90 🤖
+  - 🇧🇩 BD-01 · 87 🤖
+  - 🇧🇩 BD-02 · 52 💬
+  - 🇧🇩 BD-03 · 48 🤖
+  - 🇵🇱 PL-01 · 86 🤖
+  - 🇭🇰 HK-01 · 86 💬
+  - 🇭🇰 HK-02 · 61 💬
+  - 🇭🇰 HK-03 · 57 💬
+  - 🇮🇳 IN-01 · 86 🤖
+  - 🇮🇳 IN-02 · 65 💬
   - 🇨🇲 CM-01 · 84 🤖
   - 🇨🇲 CM-02 · 84 🤖
-  - 🇨🇲 CM-03 · 84 🤖
-  - 🇨🇲 CM-04 · 84 🤖
-  - 🇨🇲 CM-05 · 84 🤖
-  - 🇪🇬 EG-01 · 81 💬
-  - 🇪🇸 ES-01 · 80 🤖
-  - 🇺🇸 US-01 · 78 💬
-  - 🇺🇸 US-04 · 53 🤖
-  - 🇵🇰 PK-01 · 76 🤖
-  - 🇵🇰 PK-02 · 73 🤖
-  - 🇵🇰 PK-03 · 66 🤖
-  - 🇵🇰 PK-04 · 64 🤖
-  - 🇸🇪 SE-01 · 74 🤖
-  - 🇵🇱 PL-01 · 73 🤖
-  - 🇨🇿 CZ-01 · 71 💬
-  - 🇮🇩 ID-01 · 62 💬
-  - 🇦🇺 AU-01 · 59 💬
-  - 🇻🇳 VN-02 · 55 🤖
-  - 🇰🇬 KG-01 · 48 🤖
-  - 🇿🇦 ZA-01 · 44 💬
+  - 🇩🇪 DE-01 · 83 💬
+  - 🇩🇪 DE-03 · 63 🤖
+  - 🇪🇬 EG-01 · 83 💬
+  - 🇪🇬 EG-02 · 83 💬
+  - 🇪🇬 EG-03 · 81 💬
+  - 🇪🇬 EG-04 · 71 💬
+  - 🇪🇬 EG-05 · 58 💬
+  - 🇷🇴 RO-01 · 83 🤖
+  - 🇧🇷 BR-01 · 81 🤖
+  - 🇸🇾 SY-01 · 77 💬
+  - 🇸🇾 SY-02 · 51 💬
+  - 🇹🇭 TH-01 · 77 🤖
+  - 🇹🇭 TH-02 · 54 💬
+  - 🇳🇵 NP-01 · 71 🤖
+  - 🇮🇩 ID-01 · 70 💬
+  - 🇮🇩 ID-04 · 34 💬
+  - 🇰🇬 KG-01 · 68 💬
+  - 🇷🇺 RU-01 · 67 💬
+  - 🇰🇪 KE-01 · 64 💬
+  - 🇦🇲 AM-01 · 58 💬
+  - 🇿🇦 ZA-01 · 57 💬
+  - 🇲🇩 MD-01 · 56 💬
+  - 🇰🇭 KH-01 · 55 🤖
+  - 🇺🇬 UG-01 · 45 💬
+  - 🇦🇺 AU-01 · 44 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇯🇵 日本
+  type: url-test
+  proxies:
+  - 🇯🇵 JP-01 · 94 🤖
+  - 🇯🇵 JP-02 · 92 🤖
+  - 🇯🇵 JP-03 · 92 🤖
+  - 🇯🇵 JP-04 · 90 🤖
+  - 🇯🇵 JP-05 · 64 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: 🇪🇬 埃及
   type: url-test
   proxies:
-  - 🇪🇬 EG-01 · 81 💬
-  - 🇪🇬 EG-02 · 75 💬
-  - 🇪🇬 EG-03 · 72 💬
-  - 🇪🇬 EG-04 · 68
-  - 🇪🇬 EG-05 · 68
+  - 🇪🇬 EG-01 · 83 💬
+  - 🇪🇬 EG-02 · 83 💬
+  - 🇪🇬 EG-03 · 81 💬
+  - 🇪🇬 EG-04 · 71 💬
+  - 🇪🇬 EG-05 · 58 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇺🇸 美国
+  type: url-test
+  proxies:
+  - 🇺🇸 US-01 · 92 🤖
+  - 🇺🇸 US-02 · 83 🤖
+  - 🇺🇸 US-03 · 79 💬
+  - 🇺🇸 US-04 · 75 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇮🇩 印度尼西亚
+  type: url-test
+  proxies:
+  - 🇮🇩 ID-01 · 70 💬
+  - 🇮🇩 ID-02 · 47 💬
+  - 🇮🇩 ID-03 · 44 💬
+  - 🇮🇩 ID-04 · 34 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇷🇺 俄罗斯
+  type: url-test
+  proxies:
+  - 🇷🇺 RU-01 · 67 💬
+  - 🇷🇺 RU-02 · 66
+  - 🇷🇺 RU-03 · 58 💬
+  - 🇷🇺 RU-04 · 47
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇩🇪 德国
+  type: url-test
+  proxies:
+  - 🇩🇪 DE-01 · 83 💬
+  - 🇩🇪 DE-02 · 71
+  - 🇩🇪 DE-03 · 63 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇭🇰 中国香港
+  type: url-test
+  proxies:
+  - 🇭🇰 HK-01 · 86 💬
+  - 🇭🇰 HK-02 · 61 💬
+  - 🇭🇰 HK-03 · 57 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇦🇷 阿根廷
+  type: url-test
+  proxies:
+  - 🇦🇷 AR-01 · 55
+  - 🇦🇷 AR-02 · 48 💬
+  - 🇦🇷 AR-03 · 46 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
@@ -444,198 +670,209 @@ proxy-groups:
   proxies:
   - 🇨🇲 CM-01 · 84 🤖
   - 🇨🇲 CM-02 · 84 🤖
-  - 🇨🇲 CM-03 · 84 🤖
-  - 🇨🇲 CM-04 · 84 🤖
-  - 🇨🇲 CM-05 · 84 🤖
+  - 🇨🇲 CM-03 · 50 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
-- name: 🇺🇸 美国
+- name: 🇧🇩 孟加拉国
   type: url-test
   proxies:
-  - 🇺🇸 US-01 · 78 💬
-  - 🇺🇸 US-02 · 75
-  - 🇺🇸 US-03 · 72
-  - 🇺🇸 US-04 · 53 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇵🇰 巴基斯坦
-  type: url-test
-  proxies:
-  - 🇵🇰 PK-01 · 76 🤖
-  - 🇵🇰 PK-02 · 73 🤖
-  - 🇵🇰 PK-03 · 66 🤖
-  - 🇵🇰 PK-04 · 64 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇻🇳 越南
-  type: url-test
-  proxies:
-  - 🇻🇳 VN-01 · 55 💬
-  - 🇻🇳 VN-02 · 55 🤖
-  - 🇻🇳 VN-03 · 37
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇷🇺 俄罗斯
-  type: url-test
-  proxies:
-  - 🇷🇺 RU-01 · 70 💬
-  - 🇷🇺 RU-02 · 51
-  - 🇷🇺 RU-03 · 30
+  - 🇧🇩 BD-01 · 87 🤖
+  - 🇧🇩 BD-02 · 52 💬
+  - 🇧🇩 BD-03 · 48 🤖
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: 🇰🇷 韩国
   type: url-test
   proxies:
-  - 🇰🇷 KR-01 · 93 🤖
-  - 🇰🇷 KR-02 · 83 💬
+  - 🇰🇷 KR-01 · 92 🤖
+  - 🇰🇷 KR-02 · 90 🤖
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
-- name: 🇫🇮 芬兰
+- name: 🇸🇾 叙利亚
   type: url-test
   proxies:
-  - 🇫🇮 FI-01 · 66
-  - 🇫🇮 FI-02 · 64
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇩🇪 德国
-  type: url-test
-  proxies:
-  - 🇩🇪 DE-01 · 89 🤖
-  - 🇩🇪 DE-02 · 74 💬
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇭🇰 中国香港
-  type: url-test
-  proxies:
-  - 🇭🇰 HK-01 · 85 💬
-  - 🇭🇰 HK-02 · 81 💬
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇯🇵 日本
-  type: url-test
-  proxies:
-  - 🇯🇵 JP-01 · 94 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇨🇭 瑞士
-  type: url-test
-  proxies:
-  - 🇨🇭 CH-01 · 90 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇱🇺 卢森堡
-  type: url-test
-  proxies:
-  - 🇱🇺 LU-01 · 90 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇺🇦 乌克兰
-  type: url-test
-  proxies:
-  - 🇺🇦 UA-01 · 88 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇸🇪 瑞典
-  type: url-test
-  proxies:
-  - 🇸🇪 SE-01 · 74 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇨🇿 捷克
-  type: url-test
-  proxies:
-  - 🇨🇿 CZ-01 · 71 💬
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇸🇬 新加坡
-  type: url-test
-  proxies:
-  - 🇸🇬 SG-01 · 88 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇵🇱 波兰
-  type: url-test
-  proxies:
-  - 🇵🇱 PL-01 · 73 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇪🇸 西班牙
-  type: url-test
-  proxies:
-  - 🇪🇸 ES-01 · 80 🤖
-  url: http://www.gstatic.com/generate_204
-  interval: 180
-  tolerance: 50
-- name: 🇮🇷 伊朗
-  type: url-test
-  proxies:
-  - 🇮🇷 IR-01 · 62
+  - 🇸🇾 SY-01 · 77 💬
+  - 🇸🇾 SY-02 · 51 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: 🇹🇭 泰国
   type: url-test
   proxies:
-  - 🇹🇭 TH-01 · 78 💬
+  - 🇹🇭 TH-01 · 77 🤖
+  - 🇹🇭 TH-02 · 54 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
-- name: 🇦🇺 澳大利亚
+- name: 🇮🇳 印度
   type: url-test
   proxies:
-  - 🇦🇺 AU-01 · 59 💬
+  - 🇮🇳 IN-01 · 86 🤖
+  - 🇮🇳 IN-02 · 65 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
-- name: 🇮🇩 印度尼西亚
+- name: 🇨🇦 加拿大
   type: url-test
   proxies:
-  - 🇮🇩 ID-01 · 62 💬
+  - 🇨🇦 CA-01 · 94 🤖
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
-- name: 🇲🇽 墨西哥
+- name: 🇬🇧 英国
   type: url-test
   proxies:
-  - 🇲🇽 MX-01 · 47
+  - 🇬🇧 GB-01 · 71
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇵🇱 波兰
+  type: url-test
+  proxies:
+  - 🇵🇱 PL-01 · 86 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇺🇦 乌克兰
+  type: url-test
+  proxies:
+  - 🇺🇦 UA-01 · 90 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇱🇺 卢森堡
+  type: url-test
+  proxies:
+  - 🇱🇺 LU-01 · 91 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇫🇮 芬兰
+  type: url-test
+  proxies:
+  - 🇫🇮 FI-01 · 63
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇷🇴 罗马尼亚
+  type: url-test
+  proxies:
+  - 🇷🇴 RO-01 · 83 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇫🇷 法国
+  type: url-test
+  proxies:
+  - 🇫🇷 FR-01 · 69
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇦🇲 亚美尼亚
+  type: url-test
+  proxies:
+  - 🇦🇲 AM-01 · 58 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇧🇷 巴西
+  type: url-test
+  proxies:
+  - 🇧🇷 BR-01 · 81 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇲🇩 摩尔多瓦
+  type: url-test
+  proxies:
+  - 🇲🇩 MD-01 · 56 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: 🇰🇬 吉尔吉斯斯坦
   type: url-test
   proxies:
-  - 🇰🇬 KG-01 · 48 🤖
+  - 🇰🇬 KG-01 · 68 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
-- name: 🇳🇵 尼泊尔
+- name: 🇰🇪 肯尼亚
   type: url-test
   proxies:
-  - 🇳🇵 NP-01 · 52 💬
+  - 🇰🇪 KE-01 · 64 💬
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
 - name: 🇿🇦 南非
   type: url-test
   proxies:
-  - 🇿🇦 ZA-01 · 44 💬
+  - 🇿🇦 ZA-01 · 57 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇦🇹 奥地利
+  type: url-test
+  proxies:
+  - 🇦🇹 AT-01 · 57 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇹🇷 土耳其
+  type: url-test
+  proxies:
+  - 🇹🇷 TR-01 · 45 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇻🇳 越南
+  type: url-test
+  proxies:
+  - 🇻🇳 VN-01 · 59 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇳🇵 尼泊尔
+  type: url-test
+  proxies:
+  - 🇳🇵 NP-01 · 71 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇲🇽 墨西哥
+  type: url-test
+  proxies:
+  - 🇲🇽 MX-01 · 31 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇺🇬 乌干达
+  type: url-test
+  proxies:
+  - 🇺🇬 UG-01 · 45 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇵🇭 菲律宾
+  type: url-test
+  proxies:
+  - 🇵🇭 PH-01 · 36 💬
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇰🇭 柬埔寨
+  type: url-test
+  proxies:
+  - 🇰🇭 KH-01 · 55 🤖
+  url: http://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+- name: 🇦🇺 澳大利亚
+  type: url-test
+  proxies:
+  - 🇦🇺 AU-01 · 44 🤖
   url: http://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
